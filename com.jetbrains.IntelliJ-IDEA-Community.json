@@ -33,8 +33,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "sha256": "1b72934cb289ffe2b711cc3c19d41c85831c93e24128f4b309a3094a752622e5",
-                    "url": "https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.1/idea-2026.3.1-aarch64.tar.gz",
+                    "sha256": "21546101fd3bf8dc7aee646b4137b660e79e7528beaea153454c722ad5b1a8a1",
+                    "url": "https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2-aarch64.tar.gz",
                     "x-checker-data": {
                         "type": "jetbrains",
                         "code": "IIC",
@@ -48,8 +48,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "sha256": "30eac75e89954ac893a984cd68160cece40fdab7e591934663e4daa1d51531b9",
-                    "url": "https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.1/idea-2026.3.1.tar.gz",
+                    "sha256": "e30fbeb02124debc3018b68ab1b272943e8ccbd48e5ac466d0bfefca190717b5",
+                    "url": "https://github.com/JetBrains/intellij-community/releases/download/idea/2026.3.2/idea-2026.3.2.tar.gz",
                     "x-checker-data": {
                         "type": "jetbrains",
                         "code": "IIC",
