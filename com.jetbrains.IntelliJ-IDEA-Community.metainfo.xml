@@ -72,10 +72,14 @@
             <caption>Detection of code duplicates</caption>
         </screenshot>
     </screenshots>
+    <!-- https://data.services.jetbrains.com/products/releases?code=IIU&type=release&latest=true -->
     <releases>
         <release version="2026.3.2" date="2026-12-17">
             <url type="details">https://github.com/JetBrains/intellij-community/releases/tag/idea/2026.3.2</url>
-            <description></description>
+            <description>
+                <p>IntelliJ IDEA 2026.3.2 is out, fixing security issues. To learn more about the fixed vulnerabilities directly related to IntelliJ IDEA, check out our Security Bulletin. Security bulletins are usually published a few days after the release date.</p>
+                <p>For more details, please refer to the release notes.</p>
+            </description>
         </release>
         <release version="2026.3.1" date="2026-12-03">
             <url type="details">https://github.com/JetBrains/intellij-community/releases/tag/idea/2026.3.1</url>
